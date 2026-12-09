@@ -238,27 +238,117 @@ int main(){
 // cout<<endl;
 // cout<<endl;
 // }
-int n;
-cin>>n;
-for(int i=0;i<n;i++){
-   for(int j=0;j<i;j++){
-    cout<<" ";
-   }for(int j=0;j<(n-i);j++){
-    cout<<"*";
-   }for(int j=0;j<(n-i-1);j++){
-    cout<<"*";
-   }
-   cout<<endl;
-}
-
-
-
-
-
-
-
-
-
+// int n;
+// cin>>n;
+// for(int i=0;i<n;i++){
+//    for(int j=0;j<i;j++){
+//     cout<<" ";
+//    }for(int j=0;j<(n-i);j++){
+//     cout<<"*";
+//    }for(int j=0;j<(n-i-1);j++){
+//     cout<<"*";
+//    }
+//    cout<<endl;
+// }
+// to check weather a number is a n armstrong or not ckecked
+// int num,digit,originalnum;double sum=0.0;
+// cout<<"enter the number ";
+// cin>>num;
+// originalnum=num;
+// while(num<0){
+//     digit=num%10;
+//     sum += digit*digit*digit;//we can also use cmath here and use pow() ok
+//     num=num/10;
+// }
+// if(originalnum == sum){
+//     cout<<"the entered number is an armstrong";
+// }else{
+//     cout<<"the entered number is not an armstrong";
+// }
+// ################questions of the notes lecture number 12
+// int n ;
+// cin>>n;
+// for(int i=1;i<=n;i++){
+//   for(int j=1;j<=i;j++){
+//     cout<<j<<" ";
+//   }for(int j=1;j<=(n-i);j++){
+//     cout<<i<<" ";
+//   }  
+//   cout<<endl;
+// }
+// cout<<endl;
+// for(int i=1;i<=n;i++){
+// for(int j=1;j<=n;j++){
+//     cout<<min(i,j)<<" ";
+// }
+// cout<<endl;
+// }
+// int n;
+// cin>>n;
+// for(int i=1;i<=n;i++){
+//   for(int j=1;j<=n;j++){
+//    if(i<j){
+//     cout<<i<<" ";
+//    }else{
+//     cout<<j<<" ";
+//    }
+//   }  
+//   cout<<endl;
+// }
+// ############lecture 12 pw only question
+//
+//     }for(int j=(n-1);j>=1;j--){
+//         if(i<j){
+//             cout<<i<<" ";
+//         }else{
+//             cout<<j<<" ";
+//         }
+//     }
+//     cout<<endl;
+// } int n;
+// cin>>n;
+// for(int i=1;i<=n;i++){
+//     for(int j=1;j<=n;j++){
+//         if(i<j){
+//             cout<<i<<" ";
+//         }else{
+//             cout<<j<<" ";
+//         }
+//     }for(int j=(n-1);j>=1;j--){
+//         if(i<j){
+//             cout<<i<<" ";
+//         }else{
+//             cout<<j<<" ";
+//         }
+//     }
+//     cout<<endl;
+// }
+// for(int i=(n-1);i>=1;i--){
+//     for(int j=1;j<=n;j++){
+//         if(j<i){
+//             cout<<j<<" ";
+//         }else{
+//             cout<<i<<" ";
+//         }
+// orrrrrrrrrrrrrrrrr
+//  int n;
+// cin>>n;
+// for(int i=1;i<=n;i++){
+//     for(int j=1;j<=n;j++){
+//         cout<<min(i,j)<<" ";
+//     }for(int j=(n-1);j>=1;j--){
+//         cout<<min(i,j)<<" ";
+//     }
+//     cout<<endl;
+// }
+// for(int i=(n-1);i>=1;i--){
+//     for(int j=1;j<=n;j++){
+//        cout<<min(i,j)<<" ";
+//     }for(int j=(n-1);j>=1;j--){
+//         cout<<min(i,j)<<" ";
+//     }
+// cout<<endl;
+// }
 
 
 
