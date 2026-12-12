@@ -30,17 +30,17 @@ int main(){
 char alphabet;
 cin>>alphabet;
 
-switch (alphabet){
+// switch (alphabet){
 
-    case (a):
-    cout
-
-
+//     case (a):
+//     cout
 
 
 
 
-}
+
+
+// }
 
 
 
